@@ -1,0 +1,45 @@
+<resources>
+    <!-- App Name -->
+    <string name="app_name">Crop Advisory System</string>
+
+    <!-- Login / Register -->
+    <string name="Login">Login</string>
+    <string name="login">Login</string>
+    <string name="new_user_register">New here? Register</string>
+
+    <!-- Register Screen -->
+    <string name="register_title">Register</string>
+    <string name="register_name_hint">Enter Full Name</string>
+    <string name="register_phone_hint">Enter Mobile Number</string>
+    <string name="register_password_hint">Enter Password</string>
+    <string name="register_confirm_password_hint">Confirm Password</string>
+    <string name="register_button">Register</string>
+
+    <!-- OTP Screen -->
+    <string name="otp_title">Verify OTP</string>
+    <string name="otp_hint">Enter OTP</string>
+    <string name="otp_verify_button">Verify OTP</string>
+
+    <!-- Phone -->
+    <string name="phone_hint">Enter 10-digit phone number</string>
+    <string name="country_code">+91</string>
+
+    <!-- Country Codes -->
+    <string-array name="country_codes">
+        <item>+91 India</item>
+        <item>+1 USA</item>
+        <item>+44 UK</item>
+        <item>+61 Australia</item>
+        <item>+81 Japan</item>
+    </string-array>
+
+    <!-- OTP / Auth Errors & Messages -->
+    <string name="enter_phone_error">Please enter your phone number</string>
+    <string name="invalid_phone_error">Invalid phone number</string>
+    <string name="sending_otp">Sending OTP...</string>
+    <string name="verification_completed">Verification completed</string>
+    <string name="verification_failed">Verification failed. Try again</string>
+    <string name="otp_sent">OTP sent successfully</string>
+    <string name="auth_success">Authentication successful</string>
+    <string name="auth_failed">Authentication failed</string>
+</resources>

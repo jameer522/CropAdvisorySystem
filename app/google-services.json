@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "287017220226",
+    "project_id": "cropadvisorysystem-2cd67",
+    "storage_bucket": "cropadvisorysystem-2cd67.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:287017220226:android:b54e73e01b9b846cd31c9b",
+        "android_client_info": {
+          "package_name": "com.example.cropadvisory"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDX8jCJz1qS5FuTC1iojzfiWARDY7RZIr8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:287017220226:android:c1dc487e9cdaa14fd31c9b",
+        "android_client_info": {
+          "package_name": "com.example.cropadvisorysystem"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDX8jCJz1qS5FuTC1iojzfiWARDY7RZIr8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
