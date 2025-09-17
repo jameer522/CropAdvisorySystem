@@ -1,5 +1,6 @@
 package com.example.cropadvisorysystem
 
+import android.content.Intent
 import android.os.Bundle
 import android.widget.Button
 import android.widget.EditText
@@ -26,7 +27,7 @@ class VerifyOTPActivity : AppCompatActivity() {
 
         btnVerifyOTP.setOnClickListener {
             val otp = etOTP.text.toString().trim()
-            if(otp.isEmpty()){
+            if (otp.isEmpty()) {
                 etOTP.error = "Enter OTP"
                 return@setOnClickListener
             }
@@ -37,9 +38,14 @@ class VerifyOTPActivity : AppCompatActivity() {
     private fun verifyOTP(otp: String) {
         val credential = PhoneAuthProvider.getCredential(verificationId!!, otp)
         auth.signInWithCredential(credential).addOnCompleteListener { task ->
-            if(task.isSuccessful){
+            if (task.isSuccessful) {
                 Toast.makeText(this, "Login Successful", Toast.LENGTH_SHORT).show()
-                // Navigate to main app screen here
+
+                // ✅ Navigate to DashboardActivity
+                val intent = Intent(this, DashboardActivity::class.java)
+                startActivity(intent)
+                finish()
+
             } else {
                 Toast.makeText(this, "Invalid OTP", Toast.LENGTH_SHORT).show()
             }

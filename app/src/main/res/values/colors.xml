@@ -1,5 +1,23 @@
-<?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <!-- Primary brand (Green for agriculture) -->
+    <color name="primaryColor">#4CAF50</color>
+    <color name="primaryDarkColor">#388E3C</color>
+    <color name="primaryLightColor">#C8E6C9</color>
+
+    <!-- Secondary brand (Amber for highlights) -->
+    <color name="accentColor">#FFC107</color>
+    <color name="accentDarkColor">#FFA000</color>
+    <color name="accentLightColor">#FFECB3</color>
+
+    <!-- Backgrounds -->
+    <color name="backgroundColor">#F4F8F3</color>
+    <color name="surfaceColor">#FFFFFF</color>
+
+    <!-- Text colors -->
+    <color name="textColorPrimary">#212121</color>
+    <color name="textColorSecondary">#757575</color>
+
+    <!-- Fallbacks (keep old to avoid errors in night theme refs) -->
     <color name="purple_200">#FFBB86FC</color>
     <color name="purple_500">#FF6200EE</color>
     <color name="purple_700">#FF3700B3</color>

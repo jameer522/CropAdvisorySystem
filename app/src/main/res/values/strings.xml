@@ -42,4 +42,32 @@
     <string name="otp_sent">OTP sent successfully</string>
     <string name="auth_success">Authentication successful</string>
     <string name="auth_failed">Authentication failed</string>
+
+    <!-- ================= Dashboard Strings ================= -->
+
+    <!-- Sidebar -->
+    <string name="sidebar_app_name">CropAdvisorySystem</string>
+    <string name="sidebar_dashboard">Dashboard</string>
+    <string name="sidebar_soil_health">Soil Health</string>
+    <string name="sidebar_pest_detection">Pest Detection</string>
+    <string name="sidebar_market_prices">Market Prices</string>
+    <string name="sidebar_weather">Weather</string>
+
+    <!-- Welcome -->
+    <string name="welcome_title">Welcome to AgriMitra!</string>
+    <string name="welcome_subtitle">Your personal smart crop advisory assistant.</string>
+
+    <!-- Weather Alerts -->
+    <string name="weather_alerts_title">Weather Alerts</string>
+    <string name="weather_alerts_hint">Enter location</string>
+    <string name="weather_alerts_button">Get Alerts</string>
+    <string name="weather_alerts_default">Enter a location to see weather insights.</string>
+
+    <!-- Quick Actions -->
+    <string name="quick_actions_title">Quick Actions</string>
+    <string name="quick_actions_analyze_soil">Analyze Soil Health</string>
+
+    <!-- Toast Messages -->
+    <string name="toast_opening_soil_health">Opening Soil Health Analysis...</string>
+    <string name="toast_enter_location">Please enter a location</string>
 </resources>
