@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_dashboard"
+        android:icon="@drawable/ic_dashboard"
+        android:title="@string/sidebar_dashboard" />
+
+    <item
+        android:id="@+id/nav_soil_health"
+        android:icon="@drawable/ic_soil"
+        android:title="@string/sidebar_soil_health" />
+
+    <item
+        android:id="@+id/nav_pest_detection"
+        android:icon="@drawable/ic_pest"
+        android:title="@string/sidebar_pest_detection" />
+
+    <item
+        android:id="@+id/nav_market_prices"
+        android:icon="@drawable/ic_market"
+        android:title="@string/sidebar_market_prices" />
+
+    <item
+        android:id="@+id/nav_weather"
+        android:icon="@drawable/ic_weather"
+        android:title="@string/sidebar_weather" />
+
+</menu>

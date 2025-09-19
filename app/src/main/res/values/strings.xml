@@ -52,9 +52,9 @@
     <string name="sidebar_pest_detection">Pest Detection</string>
     <string name="sidebar_market_prices">Market Prices</string>
     <string name="sidebar_weather">Weather</string>
-
+    <string name="app_tagline">Smart Farming Made Easy</string>
     <!-- Welcome -->
-    <string name="welcome_title">Welcome to AgriMitra!</string>
+    <string name="welcome_title">Welcome to Crop Advisory System</string>
     <string name="welcome_subtitle">Your personal smart crop advisory assistant.</string>
 
     <!-- Weather Alerts -->
